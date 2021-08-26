@@ -11,7 +11,11 @@
 6. **Útskýrðu stuttlega hlutverk eftirfarandi glugga/svæði í Unity:**
 
 i. Scene view leið til að horfa á hluti frá áhveðnum sjónarhornum
+
 ii. Game view 
+
 iii. Project 
-iv. Hierarchy 
+
+iv. Hierarchy
+
 v. Inspector
