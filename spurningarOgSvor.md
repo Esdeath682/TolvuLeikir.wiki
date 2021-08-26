@@ -2,7 +2,7 @@
 
 2. **Útskýrðu e. GameLoop í Unity.** passar upp á það að leikurinn rennur vel, það notar awake og start til að fara á milli levels eða sequences í leik, awake ræsist alltaf fyrst, update er notað til að passa upp á það að öll functions virka.
 
-3. **Hvað er e. asset? Nefndu algengar tegundir.** hlutir sem við notum þega
+3. **Hvað er e. asset? Nefndu algengar tegundir.** hlutir sem við notum í leik, getur verið áhveðin litur.
 
 4. **Hvað er e. game object og hvernig tengist það e. components í e. Inspector?**
 
@@ -10,8 +10,8 @@
 
 6. **Útskýrðu stuttlega hlutverk eftirfarandi glugga/svæði í Unity:**
 
- i. Scene view 
- ii. Game view 
- iii. Project 
- iv. Hierarchy 
- v. Inspector
+i. Scene view leið til að horfa á hluti frá áhveðnum sjónarhornum
+ii. Game view 
+iii. Project 
+iv. Hierarchy 
+v. Inspector
