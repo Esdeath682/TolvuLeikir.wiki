@@ -8,7 +8,8 @@
 
 5. **Hvað er líkt og ólíkt með game object og e. prefab?**
 
-6. **Útskýrðu stuttlega hlutverk eftirfarandi glugga/svæði í Unity: **
+6. **Útskýrðu stuttlega hlutverk eftirfarandi glugga/svæði í Unity:**
+
  i. Scene view 
  ii. Game view 
  iii. Project 
